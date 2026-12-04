@@ -1,0 +1,37 @@
+# ============================================================
+# BizCaptain — robots.txt
+# Allow: public marketing pages and published business profiles
+# Disallow: dashboard, admin, auth, and all private routes
+# ============================================================
+
+User-agent: *
+
+# Public pages — allowed
+Allow: /$
+Allow: /store/
+
+# Block all authentication pages
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /verify-email
+
+# Block onboarding and invite flows
+Disallow: /onboarding
+Disallow: /invite/
+
+# Block entire dashboard (all sub-routes)
+Disallow: /dashboard/
+
+# Block platform admin area
+Disallow: /admin/
+
+# Block internal API routes
+Disallow: /api/
+
+# Block Next.js internals
+Disallow: /_next/
+
+# Sitemap location
+Sitemap: https://bizcaptain.in/sitemap.xml
