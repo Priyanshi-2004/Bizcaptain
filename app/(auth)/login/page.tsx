@@ -64,7 +64,7 @@ function LoginForm() {
     <div className="animate-fade-in">
       <div className="mb-8">
         <h1 className="text-2xl font-bold text-text-dark mb-1">Welcome back</h1>
-        <p className="text-sm text-muted-foreground">Sign in to your BizCaptain account</p>
+        <p className="text-sm text-muted-foreground">Sign in to your TechYanshi Business Suite account</p>
       </div>
 
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>

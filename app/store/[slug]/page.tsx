@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   const { data: business } = await supabase
     .from("businesses").select("name, description").eq("slug", params.slug).eq("is_published", true).maybeSingle();
   if (!business) return { title: "Business not found" };
-  return { title: `${business.name} | BizCaptain`, description: business.description ?? undefined };
+  return { title: `${business.name} | TechYanshi Business Suite`, description: business.description ?? undefined };
 }
 
 export default async function StorePage({ params }: { params: { slug: string } }) {
@@ -201,7 +201,7 @@ export default async function StorePage({ params }: { params: { slug: string } }
 
         {/* Footer */}
         <div className="py-10 text-center text-xs text-muted-foreground">
-          Powered by <span className="font-semibold text-primary-blue">BizCaptain</span>
+          Powered by <span className="font-semibold text-primary-blue">TechYanshi Business Suite</span>
         </div>
       </div>
     </div>

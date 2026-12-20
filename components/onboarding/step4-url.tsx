@@ -137,7 +137,7 @@ export function OnboardingStep4({ data, onFinish, onBack }: Props) {
       }, { onConflict: "business_id,user_id", ignoreDuplicates: true });
     }
 
-    toast({ title: "Business created!", description: "Welcome to BizCaptain 🎉" });
+    toast({ title: "Business created!", description: "Welcome to TechYanshi Business Suite 🎉" });
     // Use hard redirect so session cookies are sent fresh to the server
     window.location.href = "/dashboard";
   };
@@ -157,7 +157,7 @@ export function OnboardingStep4({ data, onFinish, onBack }: Props) {
           <Label htmlFor="slug">Your business URL</Label>
           <div className="flex items-center rounded-lg border border-input bg-background overflow-hidden focus-within:ring-2 focus-within:ring-ring focus-within:ring-offset-2">
             <span className="px-3 py-2 bg-muted text-muted-foreground text-sm border-r border-input whitespace-nowrap">
-              bizcaptain.in/store/
+              techyanshi.in/store/
             </span>
             <Input
               id="slug"
@@ -188,7 +188,7 @@ export function OnboardingStep4({ data, onFinish, onBack }: Props) {
         <div className="rounded-xl border border-blue-100 bg-light-bg p-4">
           <p className="text-xs text-muted-foreground mb-1">Your public profile will be at:</p>
           <p className="text-sm font-medium text-primary-blue break-all">
-            bizcaptain.in/store/{slug || "your-business-name"}
+            techyanshi.in/store/{slug || "your-business-name"}
           </p>
         </div>
 

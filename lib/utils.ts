@@ -66,7 +66,7 @@ export function truncate(text: string, length: number): string {
 }
 
 export const PUBLIC_URL =
-  process.env.NEXT_PUBLIC_APP_URL || "https://bizcaptain.in";
+  process.env.NEXT_PUBLIC_APP_URL || "https://techyanshi.in";
 
 export function getPublicStoreUrl(slug: string): string {
   return `${PUBLIC_URL}/store/${slug}`;

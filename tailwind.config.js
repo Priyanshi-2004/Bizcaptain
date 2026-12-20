@@ -15,7 +15,7 @@ module.exports = {
     },
     extend: {
       colors: {
-        // ── BizCaptain brand ──────────────────────────────────
+        // ── TechYanshi Business Suite brand ──────────────────
         navy:          "#071B49",
         "primary-blue":"#1264D8",
         "bright-blue": "#168BFF",

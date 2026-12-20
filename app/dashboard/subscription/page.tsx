@@ -121,7 +121,7 @@ export default async function SubscriptionPage() {
           ))}
         </div>
         <p className="text-xs text-muted-foreground text-center mt-4">
-          To upgrade your plan, contact <a href="mailto:support@bizcaptain.in" className="text-primary-blue hover:underline">support@bizcaptain.in</a>
+          To upgrade your plan, contact <a href="mailto:support@techyanshi.in" className="text-primary-blue hover:underline">support@techyanshi.in</a>
         </p>
       </div>
     </div>

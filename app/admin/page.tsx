@@ -29,7 +29,7 @@ export default async function AdminDashboard() {
     <div className="max-w-5xl mx-auto space-y-8">
       <div>
         <h1 className="text-2xl font-bold">Platform Overview</h1>
-        <p className="text-sm text-white/50 mt-0.5">BizCaptain admin dashboard</p>
+        <p className="text-sm text-white/50 mt-0.5">TechYanshi Business Suite admin dashboard</p>
       </div>
 
       {/* Stats */}

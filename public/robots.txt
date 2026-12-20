@@ -1,5 +1,5 @@
 # ============================================================
-# BizCaptain — robots.txt
+# TechYanshi Business Suite — robots.txt
 # Allow: public marketing pages and published business profiles
 # Disallow: dashboard, admin, auth, and all private routes
 # ============================================================
@@ -34,4 +34,4 @@ Disallow: /api/
 Disallow: /_next/
 
 # Sitemap location
-Sitemap: https://bizcaptain.in/sitemap.xml
+Sitemap: https://techyanshi.in/sitemap.xml

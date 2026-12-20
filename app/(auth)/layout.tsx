@@ -50,7 +50,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
 
         <div className="relative z-10">
           <p className="text-white/40 text-xs">
-            © {new Date().getFullYear()} BizCaptain · A product by{" "}
+            © {new Date().getFullYear()} TechYanshi Business Suite · A product by{" "}
             <span className="text-white/60 font-medium">TechYanshi</span>
           </p>
         </div>
@@ -72,7 +72,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
         </main>
 
         <footer className="lg:hidden p-6 text-center text-xs text-muted-foreground">
-          © {new Date().getFullYear()} BizCaptain · A TechYanshi Product
+          © {new Date().getFullYear()} TechYanshi Business Suite · A TechYanshi Product
         </footer>
       </div>
     </div>

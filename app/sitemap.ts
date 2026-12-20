@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 import { createClient } from "@/lib/supabase/server";
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || "https://bizcaptain.in";
+const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || "https://techyanshi.in";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // ── Static public pages ──────────────────────────────────

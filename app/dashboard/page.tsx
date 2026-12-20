@@ -24,7 +24,7 @@ export default async function DashboardPage() {
           <AlertTriangle className="h-7 w-7 text-red-500" />
         </div>
         <h2 className="font-bold text-lg text-red-800 mb-2">Account Suspended</h2>
-        <p className="text-sm text-red-600">This business account has been suspended. Please contact support@bizcaptain.in</p>
+        <p className="text-sm text-red-600">This business account has been suspended. Please contact support@techyanshi.in</p>
       </div>
     );
   }
